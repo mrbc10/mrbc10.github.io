@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/novas-funcionalidades.css">
+<link rel="shortcut icon" href="../Imanges/favicon.ico" type="image/x-icon">
+<title>Contato | Claveon</title>
+</head>
+<body>
+<nav class="navbar">
+        <div class="menu">
+            <a href="../index.html">Início</a>
+            <a href="cadastro.html">Cadastro</a>
+            <a href="login.html">Entrar</a>
+            <a href="cadastro-instrumentos.html">Cadastrar instrumento</a>
+            <a href="catalogo-instrumentos.html">Catálogo</a>
+            <a href="cadastro-obras.html">Cadastrar obra</a>
+            <a href="galeria-obras.html">Galeria de obras</a>
+            <a href="favoritos.html">Favoritos</a>
+            <a href="minha-conta.html">Minha conta</a>
+            <a href="contato.html">Contato</a>
+        </div>
+    </nav>
+<main class="pagina-claveon">
+<header class="cabecalho-pagina"><h1>Fale com a Claveon</h1><p>Envie sua dúvida, sugestão ou mensagem.</p></header>
+<section class="painel-claveon">
+<form id="formContato">
+
+<label for="nomeContato">Nome</label><input id="nomeContato" name="nome" type="text" maxlength="100" required>
+<label for="emailContato">E-mail</label><input id="emailContato" name="email" type="email" maxlength="150" required>
+<label for="assuntoContato">Assunto</label><input id="assuntoContato" name="assunto" type="text" maxlength="150" required>
+<label for="textoContato">Mensagem</label><textarea id="textoContato" name="mensagem" rows="6" required></textarea>
+
+<button type="submit" class="btn-claveon">Enviar mensagem</button>
+<p id="mensagemPagina" class="mensagem-pagina" role="status" aria-live="polite"></p>
+</form>
+<p class="voltar-link"><a href="../index.html">Voltar ao início</a></p>
+</section>
+</main>
+<script src="../js/script.js"></script>
+<script src="../js/contato.js"></script>
+</body>
+</html>

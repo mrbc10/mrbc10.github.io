@@ -1,0 +1,152 @@
+
+.formulario-instrumento {
+    width: 90%;
+    max-width: 560px;
+    margin: 60px auto;
+    padding: 35px;
+    box-sizing: border-box;
+    background: rgba(15, 15, 15, 0.94);
+    border: 1px solid goldenrod;
+    border-radius: 12px;
+    color: #F3E8C8;
+}
+
+.formulario-instrumento h1 {
+    margin: 0 0 10px;
+    text-align: center;
+    color: goldenrod;
+}
+
+.formulario-instrumento .subtitulo {
+    margin: 0 0 28px;
+    text-align: center;
+    color: #d5d0c4;
+}
+
+.formulario-instrumento form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.formulario-instrumento label {
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+.formulario-instrumento input,
+.formulario-instrumento select,
+.formulario-instrumento textarea {
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    border: 1px solid #80651e;
+    border-radius: 6px;
+    background: #202020;
+    color: #F3E8C8;
+    font: inherit;
+}
+
+.formulario-instrumento textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.formulario-instrumento input:focus,
+.formulario-instrumento select:focus,
+.formulario-instrumento textarea:focus {
+    outline: 2px solid goldenrod;
+    outline-offset: 1px;
+}
+
+.formulario-instrumento select option {
+    background: #202020;
+    color: #F3E8C8;
+}
+
+.formulario-instrumento .btn-cadastro {
+    margin-top: 18px;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    background: goldenrod;
+    color: #151515;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.formulario-instrumento .btn-cadastro:hover {
+    background: #df8f45;
+}
+
+.formulario-instrumento .btn-cadastro:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.formulario-instrumento .mensagem {
+    margin: 8px 0 0;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.formulario-instrumento .mensagem:empty {
+    display: none;
+}
+
+.formulario-instrumento .mensagem.sucesso {
+    color: #83d69a;
+}
+
+.formulario-instrumento .mensagem.erro {
+    color: #ff8c8c;
+}
+
+.formulario-instrumento .link-formulario {
+    margin: 24px 0 0;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.formulario-instrumento .link-formulario a {
+    color: goldenrod;
+}
+
+.formulario-instrumento .link-formulario a:hover {
+    color: #df8f45;
+}
+
+@media (max-width: 600px) {
+    .formulario-instrumento {
+        margin: 30px auto;
+        padding: 22px;
+    }
+}
+
+
+/* Ações de gerenciamento dos conteúdos do usuário */
+.acoes-crud {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+}
+.btn-editar, .btn-excluir {
+    border: 0;
+    border-radius: 6px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 600;
+}
+.btn-editar { background: #d4af37; color: #171717; }
+.btn-excluir { background: #a83232; color: #fff; }
+.btn-editar:hover { filter: brightness(1.08); }
+.btn-excluir:hover { background: #842525; }
+.btn-editar:disabled, .btn-excluir:disabled { opacity: .6; cursor: wait; }
+.aviso-login { font-size: .92rem; opacity: .8; }
+.mensagem-pagina.sucesso, .mensagem.sucesso { color: #237a3b; }
+.mensagem-pagina.erro, .mensagem.erro { color: #b3261e; }
+[hidden] { display: none !important; }

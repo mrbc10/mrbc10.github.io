@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/novas-funcionalidades.css">
+    <link rel="stylesheet" href="../css/catalogo-instrumentos.css">
+    <link rel="shortcut icon" href="../Imanges/favicon.ico" type="image/x-icon">
+
+    <title>Catálogo de Instrumentos | Claveon</title>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="menu">
+            <a href="../index.html">Início</a>
+            <a href="cadastro.html">Cadastro</a>
+            <a href="login.html">Entrar</a>
+            <a href="cadastro-instrumentos.html">Cadastrar instrumento</a>
+            <a href="catalogo-instrumentos.html">Catálogo</a>
+            <a href="cadastro-obras.html">Cadastrar obra</a>
+            <a href="galeria-obras.html">Galeria de obras</a>
+            <a href="favoritos.html">Favoritos</a>
+            <a href="minha-conta.html">Minha conta</a>
+            <a href="contato.html">Contato</a>
+        </div>
+    </nav>
+
+    
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="catalogo">
+
+        <header class="cabecalho-catalogo">
+            <h1>Catálogo de Instrumentos</h1>
+
+            <p>
+                Conheça os instrumentos cadastrados na plataforma Claveon.
+            </p>
+        </header>
+
+        <!-- INSTRUMENTOS CARREGADOS PELO JAVASCRIPT -->
+        <section
+            id="listaInstrumentos"
+            class="lista-instrumentos"
+            aria-live="polite"
+        >
+
+            <p class="estado-catalogo">
+                Carregando instrumentos...
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- SCRIPTS -->
+    <script src="../js/script.js"></script>
+    <script src="../js/catalogo-instrumentos.js"></script>
+
+</body>
+</html>

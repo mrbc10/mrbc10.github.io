@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/novas-funcionalidades.css">
+<link rel="shortcut icon" href="../Imanges/favicon.ico" type="image/x-icon">
+<title>Cadastrar obra | Claveon</title>
+</head>
+<body>
+<nav class="navbar">
+        <div class="menu">
+            <a href="../index.html">Início</a>
+            <a href="cadastro.html">Cadastro</a>
+            <a href="login.html">Entrar</a>
+            <a href="cadastro-instrumentos.html">Cadastrar instrumento</a>
+            <a href="catalogo-instrumentos.html">Catálogo</a>
+            <a href="cadastro-obras.html">Cadastrar obra</a>
+            <a href="galeria-obras.html">Galeria de obras</a>
+            <a href="favoritos.html">Favoritos</a>
+            <a href="minha-conta.html">Minha conta</a>
+            <a href="contato.html">Contato</a>
+        </div>
+    </nav>
+<main class="pagina-claveon">
+<header class="cabecalho-pagina"><h1>Compartilhe uma obra de arte</h1><p>Adicione uma obra à galeria da Claveon.</p></header>
+<section class="painel-claveon">
+<form id="formObra">
+
+<label for="tituloObra">Título da obra</label>
+<input id="tituloObra" name="titulo" type="text" maxlength="150" placeholder="Ex.: Noite estrelada" required>
+<label for="descricaoObra">Descrição</label>
+<textarea id="descricaoObra" name="descricao" rows="4" placeholder="Conte um pouco sobre a obra"></textarea>
+<label for="imagemObra">URL ou caminho da imagem</label>
+<input id="imagemObra" name="imagem" type="text" placeholder="https://... ou ../Imanges/obra.jpg" required>
+<button type="submit" class="btn-claveon">Cadastrar obra</button>
+<p id="mensagemPagina" class="mensagem-pagina" role="status" aria-live="polite"></p>
+</form>
+<p class="voltar-link"><a href="galeria-obras.html">Ver galeria de obras</a></p>
+</section>
+</main>
+<script src="../js/script.js"></script>
+<script src="../js/obras.js"></script>
+</body>
+</html>

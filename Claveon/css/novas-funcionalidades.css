@@ -1,0 +1,54 @@
+
+.pagina-claveon{width:90%;max-width:760px;margin:48px auto 70px;color:#F3E8C8}
+.cabecalho-pagina{text-align:center;margin-bottom:28px}
+.cabecalho-pagina h1,.cabecalho-catalogo h1{color:#D4AF37}
+.cabecalho-pagina p{color:#d5d0c4;line-height:1.6}
+.painel-claveon{background:rgba(15,15,15,.94);border:1px solid #D4AF37;border-radius:12px;padding:30px}
+.painel-claveon form{display:flex;flex-direction:column;gap:10px}
+.painel-claveon label{margin-top:8px;font-weight:bold;color:#F3E8C8}
+.painel-claveon input,.painel-claveon textarea{width:100%;box-sizing:border-box;padding:12px;border:1px solid #80651e;border-radius:6px;background:#202020;color:#F3E8C8;font:inherit}
+.painel-claveon textarea{resize:vertical}
+.painel-claveon input:focus,.painel-claveon textarea:focus{outline:2px solid goldenrod}
+.btn-claveon{display:inline-block;margin-top:14px;padding:13px 18px;border:1px solid goldenrod;border-radius:6px;background:goldenrod;color:#151515;font-weight:bold;font-size:15px;text-align:center;text-decoration:none;cursor:pointer}
+.btn-claveon:hover{background:#df8f45;border-color:#df8f45}
+.link-botao{margin-top:18px}
+.mensagem-pagina{text-align:center;min-height:20px;margin:8px 0 0}
+.mensagem-pagina.sucesso{color:#83d69a}.mensagem-pagina.erro{color:#ff8c8c}
+.voltar-link{text-align:center;margin:22px 0 0}.voltar-link a{color:goldenrod}
+.grade-obras{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.card-obra{background:rgba(15,15,15,.94);border:1px solid goldenrod;border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.imagem-obra{height:230px;background:#202020;display:flex;align-items:center;justify-content:center;padding:8px}
+.imagem-obra img{width:100%;height:100%;object-fit:contain}
+.conteudo-obra{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.conteudo-obra h2{color:goldenrod;margin:0;font-size:21px}
+.conteudo-obra p{color:#d5d0c4;line-height:1.5;margin:0;overflow-wrap:anywhere}
+.acao-obra{margin-top:auto;align-self:flex-start;background:transparent;color:#ff9999;border:1px solid #a44;border-radius:5px;padding:8px 12px;cursor:pointer}
+.painel-favoritos{max-width:600px;margin:0 auto 28px}
+.atalhos-home{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin:22px auto}
+@media(max-width:600px){.pagina-claveon{width:92%;margin:30px auto}.painel-claveon{padding:22px}.grade-obras{grid-template-columns:1fr}}
+
+
+/* Ações de gerenciamento dos conteúdos do usuário */
+.acoes-crud {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+}
+.btn-editar, .btn-excluir {
+    border: 0;
+    border-radius: 6px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 600;
+}
+.btn-editar { background: #d4af37; color: #171717; }
+.btn-excluir { background: #a83232; color: #fff; }
+.btn-editar:hover { filter: brightness(1.08); }
+.btn-excluir:hover { background: #842525; }
+.btn-editar:disabled, .btn-excluir:disabled { opacity: .6; cursor: wait; }
+.aviso-login { font-size: .92rem; opacity: .8; }
+.mensagem-pagina.sucesso, .mensagem.sucesso { color: #237a3b; }
+.mensagem-pagina.erro, .mensagem.erro { color: #b3261e; }
+[hidden] { display: none !important; }

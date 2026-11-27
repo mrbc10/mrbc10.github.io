@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minha conta | Claveon</title>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/novas-funcionalidades.css">
+<link rel="shortcut icon" href="../Imanges/favicon.ico" type="image/x-icon">
+</head>
+<body>
+<nav class="navbar"><div class="menu">
+<a href="../index.html">Início</a><a href="cadastro.html">Cadastro</a><a href="login.html">Entrar</a>
+<a href="cadastro-instrumentos.html">Cadastrar instrumento</a><a href="catalogo-instrumentos.html">Catálogo</a>
+<a href="cadastro-obras.html">Cadastrar obra</a><a href="galeria-obras.html">Galeria de obras</a>
+<a href="favoritos.html">Favoritos</a><a href="minha-conta.html">Minha conta</a><a href="contato.html">Contato</a>
+</div></nav>
+<main class="pagina-claveon">
+<header class="cabecalho-pagina"><h1>Minha conta</h1><p>Gerencie seus dados e sua sessão.</p></header>
+<section class="painel-claveon" id="painelConta">
+<p id="estadoConta" role="status">Carregando dados da conta...</p>
+<form id="formConta" hidden>
+<label for="contaNome">Nome completo</label><input id="contaNome" required maxlength="120">
+<label for="contaEmail">E-mail</label><input id="contaEmail" type="email" required maxlength="180">
+<label for="contaTelefone">Telefone</label><input id="contaTelefone" required maxlength="30">
+<label for="senhaAtual">Senha atual (somente se quiser trocar a senha)</label><input id="senhaAtual" type="password" autocomplete="current-password">
+<label for="novaSenha">Nova senha (opcional, mínimo 8 caracteres)</label><input id="novaSenha" type="password" autocomplete="new-password">
+<button class="btn-claveon" type="submit">Salvar alterações</button>
+<p id="mensagemConta" class="mensagem-pagina" role="status"></p>
+</form>
+<div id="acoesConta" hidden>
+<button type="button" class="btn-editar" id="btnSair">Sair da conta</button>
+<hr>
+<h2>Excluir minha conta</h2>
+<p>Essa ação é permanente. Seus instrumentos, obras e favoritos também serão excluídos.</p>
+<label for="senhaExcluir">Confirme sua senha</label><input id="senhaExcluir" type="password" autocomplete="current-password">
+<button type="button" class="btn-excluir" id="btnExcluirConta">Excluir minha conta</button>
+<p id="mensagemExcluirConta" class="mensagem-pagina" role="status"></p>
+</div>
+</section>
+</main>
+<script src="../js/minha-conta.js"></script>
+</body></html>
